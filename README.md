@@ -53,3 +53,4 @@ A minimal yet fully functional Django web application built inside a single Pyth
 This project breaks down the Django framework to its bare essentials, making it easy to understand what every component does without the noise of a full project setup. It's a powerful learning exercise that builds real confidence in how Django works at its core.
 
 ## Run the Project
+https://github.com/user-attachments/assets/79e55bed-07b9-4909-85f5-452df9638207
